@@ -36,7 +36,7 @@ try {
     SettingsManager,
     VERSION,
   } = await import('@earendil-works/pi-coding-agent');
-  assert.equal(VERSION, '1.5.0', 'test the actual pinned Pi host, not a stale override');
+  assert.equal(VERSION, '1.9.1', 'test the actual pinned Pi host, not a stale override');
   const manifest = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
   for (const name of [
     '@earendil-works/pi-ai',
